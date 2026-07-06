@@ -1,0 +1,5 @@
+[
+  { "name": "Dog", "type": "Pet" },
+  { "name": "Tiger", "type": "Wild" },
+  { "name": "Cow", "type": "Domestic" }
+]
